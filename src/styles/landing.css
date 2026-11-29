@@ -122,6 +122,8 @@
   font-size: var(--scena-text-xs); color: var(--scena-text-muted);
 }
 
+.scena-footer__copyright { color: var(--scena-text-primary); line-height: 1.5; overflow-wrap: anywhere; }
+
 @media (max-width: 900px) {
   .scena-landing__nav-links { display: none; }
   .scena-footer__grid { grid-template-columns: repeat(2, 1fr); }

@@ -245,7 +245,7 @@ export function LandingPage() {
           </div>
         </div>
         <div className="scena-footer__bottom">
-          <span>© {new Date().getFullYear()} Scena, a KpnSolute product.</span>
+          <span className="scena-footer__copyright">© {new Date().getFullYear()} Jeremiah J. McDowell. All rights reserved.</span>
           <Link to="/docs">Service documentation</Link>
         </div>
       </footer>
